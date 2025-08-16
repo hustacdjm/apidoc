@@ -1,0 +1,9 @@
+com.eduelite.component
+com.eduelite.component.business
+com.eduelite.component.business.registerFunctions
+com.eduelite.component.controller
+com.eduelite.component.DTO
+com.eduelite.component.repository
+com.eduelite.component.schema
+com.eduelite.component.service
+com.eduelite.component.webclient
